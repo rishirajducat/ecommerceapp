@@ -9,9 +9,13 @@ const port = 4009;
 app.use(cors());
 app.use(express.json());
 
+//admin routes
 const adminAuthroutes = require("./routes/admin/adminAuthRoutes");
 app.use("/adminauth/api", adminAuthroutes);
 
+//user routes
+const userAuthroutes = require("./routes/user/userAuthRoutes")
+app.use("/userauth/api", userAuthroutes)
 
 
 app.get('/', (req, res) => {
