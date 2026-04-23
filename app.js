@@ -17,6 +17,10 @@ app.use("/adminauth/api", adminAuthroutes);
 const userAuthroutes = require("./routes/user/userAuthRoutes")
 app.use("/userauth/api", userAuthroutes)
 
+const productroutes = require("./routes/products/productroutes");
+
+app.use("/product/api", productroutes);
+
 
 app.get('/', (req, res) => {
     res.status(200).json("Server chal raha hai` 🚀");
