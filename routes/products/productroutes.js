@@ -16,5 +16,13 @@ router.get("/getcategory", productController.GetCategory);
 router.post("/addProducts", [adminauthenticate, productUpload.single("productimage")], productController.AddProducts);
 router.get("/getProducts", productController.getAllProducts);
 
+router.post("/addcategory", adminauthenticate, productController.AddCategory);
+
+router.post( "/addProducts",[adminauthenticate, productUpload.single("productimage")],productController.AddProducts,);
+router.get("/getsingleProduct/:productid", productController.getSingleProduct);
+
+router.delete( "/deleteproducts/:productid", adminauthenticate, productController.DeleteProducts,);
+
+router.get("/getLatestProducts", productController.getLatestProducts);
 
 module.exports = router;
