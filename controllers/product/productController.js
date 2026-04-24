@@ -124,16 +124,7 @@ exports.getAllProducts = async (req, res) => {
 };
 
 
-exports.getSingleProduct = async (req, res) => {
-    const { productid } = req.params;
 
-    try {
-        const getSingleProductdata = await productsdb.findOne({ _id: productid });
-        res.status(200).json(getSingleProductdata);
-    } catch (error) {
-        res.status(400).json(error);
-    }
-};
 exports.DeleteProducts = async (req, res) => {
     const { productid } = req.params;
 
